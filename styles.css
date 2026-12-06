@@ -454,3 +454,18 @@ header[data-nav] { position: relative !important; }
   #topo [data-hero-copy] > div > p:first-child { letter-spacing: .16em !important; gap: 12px !important; }
   #topo [data-hero-copy] > div > p:first-child > span { width: 28px !important; }
 }
+
+/* Seção 2: estado desejado + imagem de conexão */
+.desired-state { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: clamp(32px,5vw,80px); align-items: center; }
+.desired-state__art { margin: 0; }
+.perf-net { display: block; width: 100%; height: auto; overflow: visible; }
+.desired-state__art figcaption { margin-top: 14px; font-family: 'Hanken Grotesk', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; color: #96989e; text-align: right; }
+.perf-net__pulse { transform-origin: 372px 62px; animation: pn-pulse 3.6s ease-in-out infinite; }
+@keyframes pn-pulse { 0%,100% { opacity: .55; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .perf-net__pulse { animation: none; } }
+.pillar-card__text { font-family: 'Hanken Grotesk', sans-serif; font-size: clamp(14px,1.05vw,16px); font-weight: 300; line-height: 1.65; color: #A7A7A3; margin: 14px 0 0; text-wrap: pretty; }
+@media (max-width: 820px) {
+  .desired-state { grid-template-columns: 1fr; }
+  .desired-state__art { max-width: 440px; }
+  .desired-state__art figcaption { text-align: left; }
+}
