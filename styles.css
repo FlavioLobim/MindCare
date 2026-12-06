@@ -448,3 +448,9 @@ header[data-nav] { position: relative !important; }
   }
   #topo > div:last-child { display: none !important; }
 }
+
+/* Selo do topo cabe em uma linha no celular */
+@media (max-width: 600px) {
+  #topo [data-hero-copy] > div > p:first-child { letter-spacing: .16em !important; gap: 12px !important; }
+  #topo [data-hero-copy] > div > p:first-child > span { width: 28px !important; }
+}
