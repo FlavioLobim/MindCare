@@ -133,7 +133,7 @@
     copyButton.addEventListener('click', async () => {
       const status = document.querySelector('#copy-status');
       try {
-        await navigator.clipboard.writeText('contato@mindcare.com.br');
+        await navigator.clipboard.writeText('comercial@institutomindcare.com.br');
         status.textContent = 'E-mail copiado.';
       } catch {
         status.textContent = 'Não foi possível copiar automaticamente. Selecione o endereço acima para copiá-lo.';
